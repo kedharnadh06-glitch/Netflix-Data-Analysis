@@ -1,0 +1,21 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in
+s1,Movie,Red Sky,John Smith,Actor A,United States,September 9 2021,2021,PG-13,120 min,Action & Adventure
+s2,TV Show,The Mystery,Jane Doe,Actor B,India,October 12 2020,2020,TV-MA,2 Seasons,Thrillers
+s3,Movie,Love Story,David Lee,Actor C,India,January 5 2019,2019,PG,95 min,Romantic Movies
+s4,Movie,Space Journey,Mike Brown,Actor D,Canada,March 7 2022,2022,PG-13,130 min,Sci-Fi & Fantasy
+s5,TV Show,Crime Files,Anna White,Actor E,United Kingdom,June 14 2021,2021,TV-14,3 Seasons,Crime TV Shows
+s6,Movie,Funny Days,Robert King,Actor F,India,July 18 2020,2020,PG,110 min,Comedies
+s7,Movie,The Warrior,Raj Kumar,Actor G,India,August 20 2021,2021,R,140 min,Action & Adventure
+s8,TV Show,Cooking Master,Sarah Green,Actor H,United States,May 11 2019,2019,TV-G,4 Seasons,Reality TV
+s9,Movie,Ocean Deep,Chris Wood,Actor I,Australia,April 10 2018,2018,PG,100 min,Documentaries
+s10,Movie,Ghost House,Kevin Hall,Actor J,Canada,December 1 2022,2022,R,105 min,Horror Movies
+s11,TV Show,Tech World,Emily Clark,Actor K,India,February 8 2023,2023,TV-PG,1 Season,Docuseries
+s12,Movie,Kingdom Rise,Alex Scott,Actor L,United Kingdom,November 15 2021,2021,PG-13,125 min,Dramas
+s13,Movie,Dream Chaser,Peter Wilson,Actor M,India,January 20 2022,2022,PG,98 min,Dramas
+s14,TV Show,City Life,Mary Jones,Actor N,United States,March 22 2020,2020,TV-14,5 Seasons,Dramas
+s15,Movie,Final Battle,Tom Harris,Actor O,India,September 30 2023,2023,R,150 min,Action & Adventure
+s16,Movie,Nature Calls,Olivia Young,Actor P,Australia,July 5 2021,2021,G,90 min,Documentaries
+s17,TV Show,Medical Cases,Linda Moore,Actor Q,Canada,May 8 2022,2022,TV-MA,2 Seasons,TV Dramas
+s18,Movie,Hidden Truth,James Allen,Actor R,United States,August 12 2020,2020,PG-13,115 min,Thrillers
+s19,Movie,The Artist,Sophia Walker,Actor S,France,April 18 2019,2019,PG,102 min,Independent Movies
+s20,TV Show,Football Stars,Daniel Adams,Actor T,Brazil,June 1 2021,2021,TV-G,3 Seasons,Sports
